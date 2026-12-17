@@ -1,0 +1,45 @@
+panel,row,col,cellb,cells
+(a) Cell level,"Callaway-Sant'Anna, all cells",1,-0.0461**,(0.0232)
+(a) Cell level,"Callaway-Sant'Anna, all cells",2,-0.58***,(0.20)
+(a) Cell level,"Callaway-Sant'Anna, all cells",3,-0.1232***,(0.0308)
+(a) Cell level,"Callaway-Sant'Anna, all cells",4,-0.0205***,(0.0046)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",1,-0.1358,(0.1331)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",2,1.94***,(0.28)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",3,-0.2618,(0.1876)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",4,-0.0323*,(0.0170)
+(a) Cell level,"Imputation estimator, cell and year FE",1,0.0622,(0.0441)
+(a) Cell level,"Imputation estimator, cell and year FE",2,-0.41,(0.28)
+(a) Cell level,"Imputation estimator, cell and year FE",3,0.0395,(0.0466)
+(a) Cell level,"Imputation estimator, cell and year FE",4,-0.0068,(0.0068)
+(a) Cell level,"Poisson, cohort-by-year effects",1,-0.025,(0.031)
+(a) Cell level,"Poisson, cohort-by-year effects",3,-0.057*,(0.030)
+(a) Cell level,Dep. var. mean,1,1.190,
+(a) Cell level,Dep. var. mean,2,14.52,
+(a) Cell level,Dep. var. mean,3,1.304,
+(a) Cell level,Dep. var. mean,4,0.286,
+(a) Cell level,Number of cells,1,"306,754",
+(a) Cell level,Cells with restaurants in at least one year,1,"86,271",
+(a) Cell level,"Mean of the non-halal share, cell-years with restaurants",2,89.6,
+(b) Mosque level,Callaway-Sant'Anna,1,-28.530***,(5.491)
+(b) Mosque level,Callaway-Sant'Anna,2,-3.22**,(1.33)
+(b) Mosque level,Callaway-Sant'Anna,3,-0.671,(8.398)
+(b) Mosque level,Callaway-Sant'Anna,4,-0.285***,(0.043)
+(b) Mosque level,"Imputation estimator, mosque and year FE",1,21.692**,(11.035)
+(b) Mosque level,"Imputation estimator, mosque and year FE",2,-0.96,(0.95)
+(b) Mosque level,"Imputation estimator, mosque and year FE",3,18.495,(11.615)
+(b) Mosque level,"Imputation estimator, mosque and year FE",4,-0.183***,(0.039)
+(b) Mosque level,"Poisson, cohort-by-year effects",1,-0.030,(0.032)
+(b) Mosque level,"Poisson, cohort-by-year effects",3,-0.062**,(0.031)
+(b) Mosque level,Dep. var. mean,1,253.45,
+(b) Mosque level,Dep. var. mean,2,52.03,
+(b) Mosque level,Dep. var. mean,3,277.71,
+(b) Mosque level,Dep. var. mean,4,3.007,
+(b) Mosque level,Number of mosques,1,"1,440",
+"(c) Why the halal count falls, 2018-2022","Callaway-Sant'Anna, all cells",1,-0.0412***,(0.0043)
+"(c) Why the halal count falls, 2018-2022","Callaway-Sant'Anna, all cells",2,-0.0148***,(0.0018)
+"(c) Why the halal count falls, 2018-2022","Callaway-Sant'Anna, all cells",3,-0.0203***,(0.0027)
+"(c) Why the halal count falls, 2018-2022",Dep. var. mean,1,0.114,
+"(c) Why the halal count falls, 2018-2022",Dep. var. mean,2,0.091,
+"(c) Why the halal count falls, 2018-2022",Dep. var. mean,3,0.065,
+"(c) Why the halal count falls, 2018-2022",Share of the decline in column 1 (%),2,36,
+"(c) Why the halal count falls, 2018-2022",Share of the decline in column 1 (%),3,49,

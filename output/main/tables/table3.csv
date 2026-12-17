@@ -1,0 +1,44 @@
+panel,row,col,cellb,cells
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque in the same cluster,1,-0.1663***,(0.0336)
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque in the same cluster,2,-1.23***,(0.23)
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque in the same cluster,3,-4.45***,(0.69)
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque in the same cluster,4,0.364,(0.294)
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque within 2 km,1,-0.1097**,(0.0508)
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque within 2 km,2,-0.79**,(0.35)
+(a) Unrenovated mosques: exposed versus isolated,Cell level: renovated mosque within 2 km,3,-2.32**,(0.92)
+(a) Unrenovated mosques: exposed versus isolated,Mosque level: renovated mosque in the same cluster,1,-4.416,(10.497)
+(a) Unrenovated mosques: exposed versus isolated,Mosque level: renovated mosque in the same cluster,2,-6.37***,(1.64)
+(a) Unrenovated mosques: exposed versus isolated,Mosque level: renovated mosque in the same cluster,3,-7.03***,(1.42)
+(a) Unrenovated mosques: exposed versus isolated,Mosque level: renovated mosque in the same cluster,4,356.3**,(163.9)
+(a) Unrenovated mosques: exposed versus isolated,Exposed mosques,1,112,
+(a) Unrenovated mosques: exposed versus isolated,Exposed mosques,2,112,
+(a) Unrenovated mosques: exposed versus isolated,Exposed mosques,3,100,
+(a) Unrenovated mosques: exposed versus isolated,Exposed mosques,4,112,
+(a) Unrenovated mosques: exposed versus isolated,Isolated control mosques,1,301,
+(a) Unrenovated mosques: exposed versus isolated,Isolated control mosques,2,301,
+(a) Unrenovated mosques: exposed versus isolated,Isolated control mosques,3,289,
+(a) Unrenovated mosques: exposed versus isolated,Isolated control mosques,4,301,
+(a) Unrenovated mosques: exposed versus isolated,Cells (cell-level rows),1,"102,622",
+(a) Unrenovated mosques: exposed versus isolated,Cells (cell-level rows),2,"102,622",
+(a) Unrenovated mosques: exposed versus isolated,Cells (cell-level rows),3,"40,321",
+(a) Unrenovated mosques: exposed versus isolated,Cells (cell-level rows),4,"102,622",
+(a) Unrenovated mosques: exposed versus isolated,Dep. var. mean (cell level),1,0.132,
+(a) Unrenovated mosques: exposed versus isolated,Dep. var. mean (cell level),2,1.857,
+(a) Unrenovated mosques: exposed versus isolated,Dep. var. mean (cell level),3,8.005,
+(a) Unrenovated mosques: exposed versus isolated,Dep. var. mean (cell level),4,2.019,
+(b) Contamination of the control group in the main design,No distance filter: all unrenovated mosques as controls,1,-0.0376***,(0.0042)
+(b) Contamination of the control group in the main design,No distance filter: all unrenovated mosques as controls,2,-0.43***,(0.05)
+(b) Contamination of the control group in the main design,No distance filter: all unrenovated mosques as controls,3,-1.54***,(0.29)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 2 km,1,-0.0383***,(0.0042)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 2 km,2,-0.44***,(0.05)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 2 km,3,-1.64***,(0.29)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 4 km (baseline),1,-0.0412***,(0.0042)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 4 km (baseline),2,-0.47***,(0.05)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 4 km (baseline),3,-1.94***,(0.28)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 4 km (baseline),4,-0.123***,(0.031)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 6 km,1,-0.0420***,(0.0042)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 6 km,2,-0.48***,(0.05)
+(b) Contamination of the control group in the main design,Controls with no renovated mosque within 6 km,3,-2.09***,(0.27)
+(b) Contamination of the control group in the main design,Mosques within 4 km merged into one treated cluster,1,-0.0491***,(0.0049)
+(b) Contamination of the control group in the main design,Mosques within 4 km merged into one treated cluster,2,-0.54***,(0.05)
+(b) Contamination of the control group in the main design,Mosques within 4 km merged into one treated cluster,3,-2.73***,(0.26)

@@ -1,0 +1,33 @@
+panel,row,col,cellb,cells
+(a) Cell level,"Callaway-Sant'Anna, all cells",1,0.0015,(0.0019)
+(a) Cell level,"Callaway-Sant'Anna, all cells",2,0.0003,(0.0008)
+(a) Cell level,"Callaway-Sant'Anna, all cells",3,-0.0012,(0.0011)
+(a) Cell level,"Callaway-Sant'Anna, all cells",4,-0.0003,(0.0005)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",1,0.0212*,(0.0128)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",2,0.0044,(0.0050)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",3,-0.0091,(0.0073)
+(a) Cell level,"Callaway-Sant'Anna, cell-years with restaurants",4,-0.0021,(0.0031)
+(a) Cell level,"Imputation estimator, cell and year FE",1,0.0058***,(0.0019)
+(a) Cell level,"Imputation estimator, cell and year FE",2,0.0020**,(0.0009)
+(a) Cell level,"Imputation estimator, cell and year FE",3,0.0019,(0.0015)
+(a) Cell level,"Imputation estimator, cell and year FE",4,0.0010,(0.0006)
+(a) Cell level,Dep. var. mean,1,0.071,
+(a) Cell level,Dep. var. mean,2,0.040,
+(a) Cell level,Dep. var. mean,3,0.043,
+(a) Cell level,Dep. var. mean,4,0.023,
+(a) Cell level,Number of cells,1,"306,754",
+(b) Mosque level,Callaway-Sant'Anna,1,3.216***,(0.672)
+(b) Mosque level,Callaway-Sant'Anna,2,0.049**,(0.023)
+(b) Mosque level,Callaway-Sant'Anna,3,0.530*,(0.320)
+(b) Mosque level,Callaway-Sant'Anna,4,-0.008,(0.024)
+(b) Mosque level,"Imputation estimator, mosque and year FE",1,1.829***,(0.480)
+(b) Mosque level,"Imputation estimator, mosque and year FE",2,0.050**,(0.021)
+(b) Mosque level,"Imputation estimator, mosque and year FE",3,0.612*,(0.366)
+(b) Mosque level,"Imputation estimator, mosque and year FE",4,0.039*,(0.023)
+(b) Mosque level,"Poisson, cohort-by-year effects",1,0.032,(0.024)
+(b) Mosque level,"Poisson, cohort-by-year effects",3,0.031,(0.030)
+(b) Mosque level,Dep. var. mean,1,15.22,
+(b) Mosque level,Dep. var. mean,2,1.504,
+(b) Mosque level,Dep. var. mean,3,9.19,
+(b) Mosque level,Dep. var. mean,4,1.215,
+(b) Mosque level,Number of mosques,1,"1,440",

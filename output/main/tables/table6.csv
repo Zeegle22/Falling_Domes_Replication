@@ -1,0 +1,23 @@
+panel,row,col,cellb,cells
+(a) Linear probability of exit in year t,Renovation x Post,1,0.0014,(0.0109)
+(a) Linear probability of exit in year t,Renovation x Post x Halal,2,0.0113**,(0.0050)
+(a) Linear probability of exit in year t,Renovation x Post x Near,3,0.0064**,(0.0025)
+(a) Linear probability of exit in year t,Number of firm-years,1,"4,167,789",
+(a) Linear probability of exit in year t,Number of firm-years,2,"4,098,197",
+(a) Linear probability of exit in year t,Number of firm-years,3,"3,120,908",
+(a) Linear probability of exit in year t,Adjusted R2,2,0.130,
+(a) Linear probability of exit in year t,Adjusted R2,3,0.130,
+"(b) Cox proportional hazards, hazard ratios",Renovation x Post,1,1.011,(0.008)
+"(b) Cox proportional hazards, hazard ratios",Renovation x Post,2,0.993,(0.009)
+"(b) Cox proportional hazards, hazard ratios",Renovation x Post,3,0.996,(0.010)
+"(b) Cox proportional hazards, hazard ratios",Halal,1,1.104***,(0.031)
+"(b) Cox proportional hazards, hazard ratios",Halal,2,1.061*,(0.035)
+"(b) Cox proportional hazards, hazard ratios",Halal,3,1.107***,(0.031)
+"(b) Cox proportional hazards, hazard ratios",Near,1,0.988,(0.008)
+"(b) Cox proportional hazards, hazard ratios",Near,2,0.989,(0.008)
+"(b) Cox proportional hazards, hazard ratios",Near,3,0.988,(0.012)
+"(b) Cox proportional hazards, hazard ratios",Renovation x Post x Halal,2,1.183***,(0.046)
+"(b) Cox proportional hazards, hazard ratios",Renovation x Post x Near,3,1.086***,(0.020)
+"(b) Cox proportional hazards, hazard ratios",Number of observations,1,"1,790,390",
+"(b) Cox proportional hazards, hazard ratios",Number of observations,2,"1,790,390",
+"(b) Cox proportional hazards, hazard ratios",Number of observations,3,"1,356,906",

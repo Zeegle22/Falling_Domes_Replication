@@ -1,0 +1,8 @@
+.DS_Store
+# unzipped copies of data/*.zip
+data/cell_panel.dta
+data/entry.dta
+data/exit_panel.dta
+data/exit_survival.dta
+data/frozen_cohort.dta
+data/rename_panel.dta

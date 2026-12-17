@@ -1,0 +1,21 @@
+panel,row,col,cellb,cells
+,Halal restaurants,1,-0.1200***,(0.0164)
+,Halal restaurants,2,-0.0584***,(0.0069)
+,Halal restaurants,3,-0.0286***,(0.0043)
+,Halal restaurants,4,-0.0202***,(0.0033)
+,"Halal share, all cells (pp)",1,-1.41***,(0.20)
+,"Halal share, all cells (pp)",2,-0.66***,(0.09)
+,"Halal share, all cells (pp)",3,-0.34***,(0.06)
+,"Halal share, all cells (pp)",4,-0.22***,(0.04)
+,"Halal share, cells with restaurants (pp)",1,-4.35***,(0.66)
+,"Halal share, cells with restaurants (pp)",2,-1.99***,(0.41)
+,"Halal share, cells with restaurants (pp)",3,-1.14***,(0.32)
+,"Halal share, cells with restaurants (pp)",4,-1.39***,(0.32)
+,Number of cells,1,"25,354",
+,Number of cells,2,"65,588",
+,Number of cells,3,"95,264",
+,Number of cells,4,"120,548",
+,"Number of cells, share among cells with restaurants",1,"9,805",
+,"Number of cells, share among cells with restaurants",2,"20,917",
+,"Number of cells, share among cells with restaurants",3,"26,495",
+,"Number of cells, share among cells with restaurants",4,"29,054",

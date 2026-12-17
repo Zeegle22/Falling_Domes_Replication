@@ -1,0 +1,25 @@
+panel,row,col,cellb,cells
+(a) Halal effect projected on city characteristics,Effect of renovation,1,-0.0286***,(0.0060)
+(a) Halal effect projected on city characteristics,Effect of renovation,2,-0.365***,(0.069)
+(a) Halal effect projected on city characteristics,Effect of renovation,3,-0.0211***,(0.0049)
+(a) Halal effect projected on city characteristics,Effect of renovation,4,-0.287***,(0.056)
+(a) Halal effect projected on city characteristics,x city characteristic,1,-0.0051,(0.0055)
+(a) Halal effect projected on city characteristics,x city characteristic,2,-0.082,(0.080)
+(a) Halal effect projected on city characteristics,x city characteristic,3,-0.0030,(0.0046)
+(a) Halal effect projected on city characteristics,x city characteristic,4,-0.050,(0.047)
+(a) Halal effect projected on city characteristics,Renovated mosques,1,558,
+(a) Halal effect projected on city characteristics,Renovated mosques,2,558,
+(a) Halal effect projected on city characteristics,Renovated mosques,3,731,
+(a) Halal effect projected on city characteristics,Renovated mosques,4,731,
+(b) Halal effect by subsample of renovated mosques,Halal restaurants,1,-0.0246***,(0.0072)
+(b) Halal effect by subsample of renovated mosques,Halal restaurants,2,-0.0554***,(0.0087)
+(b) Halal effect by subsample of renovated mosques,Halal restaurants,3,-0.0345***,(0.0057)
+(b) Halal effect by subsample of renovated mosques,Halal restaurants,4,-0.0402***,(0.0073)
+(b) Halal effect by subsample of renovated mosques,Mean before renovation,1,0.131,
+(b) Halal effect by subsample of renovated mosques,Mean before renovation,2,0.181,
+(b) Halal effect by subsample of renovated mosques,Mean before renovation,3,0.132,
+(b) Halal effect by subsample of renovated mosques,Mean before renovation,4,0.149,
+(b) Halal effect by subsample of renovated mosques,Renovated mosques,1,290,
+(b) Halal effect by subsample of renovated mosques,Renovated mosques,2,268,
+(b) Halal effect by subsample of renovated mosques,Renovated mosques,3,382,
+(b) Halal effect by subsample of renovated mosques,Renovated mosques,4,349,

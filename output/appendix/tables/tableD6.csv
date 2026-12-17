@@ -1,0 +1,11 @@
+panel,row,col,cellb,cells
+,Other mosques within 2 km,1,-0.0160***,(0.0030)
+,Other mosques within 2 km,2,-0.0123***,(0.0029)
+,"Halal restaurants within 2 km, 2015-2017",1,-0.0015***,(0.0002)
+,"Halal restaurants within 2 km, 2015-2017",2,-0.0010***,(0.0001)
+,Share of neighboring mosques renovated,1,0.0015,(0.0112)
+,Share of neighboring mosques renovated,2,0.0214,(0.0136)
+,Constant,1,0.0309***,(0.0071)
+,Constant,2,0.0345***,(0.0118)
+,Number of observations,1,"2,452,510",
+,Number of observations,2,"1,495,308",

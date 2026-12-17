@@ -1,0 +1,17 @@
+panel,row,col,cellb,cells
+,Clustered by mosque,1,-0.0412***,(0.0042)
+,Clustered by mosque,2,-0.47***,(0.05)
+,Clustered by mosque,3,-6.569***,(0.885)
+,Clustered by mosque,4,-3.09***,(0.95)
+,Clustered by 4 km network of mosques,1,-0.0412***,(0.0058)
+,Clustered by 4 km network of mosques,2,-0.47***,(0.07)
+,Clustered by 4 km network of mosques,3,-6.569***,(1.238)
+,Clustered by 4 km network of mosques,4,-3.09**,(1.22)
+,Clustered by city,1,-0.0412***,(0.0054)
+,Clustered by city,2,-0.47***,(0.07)
+,Clustered by city,3,-6.569***,(1.602)
+,Clustered by city,4,-3.09**,(1.36)
+,"Number of clusters, cell level (nid)",1,792,
+,"Number of clusters, mosque level (nid)",3,792,
+,"Number of clusters, cell level (cid)",1,216,
+,"Number of clusters, mosque level (cid)",3,216,

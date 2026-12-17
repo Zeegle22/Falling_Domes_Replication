@@ -1,0 +1,38 @@
+panel,row,col,cellb,cells
+(a) Callaway-Sant'Anna DID,Renovation x Post,1,0.0064**,(0.0030)
+(a) Callaway-Sant'Anna DID,Renovation x Post,2,-0.0072**,(0.0030)
+(a) Callaway-Sant'Anna DID,Renovation x Post,3,0.0031*,(0.0017)
+(a) Callaway-Sant'Anna DID,Renovation x Post,4,0.0624**,(0.0308)
+(a) Callaway-Sant'Anna DID,Renovation x Post,5,-0.0028***,(0.0010)
+(a) Callaway-Sant'Anna DID,Number of observations,1,"840,196",
+(a) Callaway-Sant'Anna DID,Number of observations,2,"840,196",
+(a) Callaway-Sant'Anna DID,Number of observations,3,"840,196",
+(a) Callaway-Sant'Anna DID,Number of observations,4,"840,196",
+(a) Callaway-Sant'Anna DID,Number of observations,5,"840,196",
+(b) Triple difference: halal versus non-halal entrants,Renovation x Post x Halal,1,0.0508***,(0.0125)
+(b) Triple difference: halal versus non-halal entrants,Renovation x Post x Halal,2,-0.0533***,(0.0128)
+(b) Triple difference: halal versus non-halal entrants,Renovation x Post x Halal,3,0.0431***,(0.0094)
+(b) Triple difference: halal versus non-halal entrants,Renovation x Post x Halal,4,0.1642***,(0.0249)
+(b) Triple difference: halal versus non-halal entrants,Number of observations,1,"830,434",
+(b) Triple difference: halal versus non-halal entrants,Number of observations,2,"830,434",
+(b) Triple difference: halal versus non-halal entrants,Number of observations,3,"830,434",
+(b) Triple difference: halal versus non-halal entrants,Number of observations,4,"830,434",
+(b) Triple difference: halal versus non-halal entrants,Adjusted R2,1,0.005,
+(b) Triple difference: halal versus non-halal entrants,Adjusted R2,2,0.004,
+(b) Triple difference: halal versus non-halal entrants,Adjusted R2,3,0.001,
+(b) Triple difference: halal versus non-halal entrants,Adjusted R2,4,0.857,
+(c) Triple difference: 0-500 m versus 1-2 km,Renovation x Post x Near,1,0.0142***,(0.0031)
+(c) Triple difference: 0-500 m versus 1-2 km,Renovation x Post x Near,2,-0.0148***,(0.0032)
+(c) Triple difference: 0-500 m versus 1-2 km,Renovation x Post x Near,3,0.0089***,(0.0021)
+(c) Triple difference: 0-500 m versus 1-2 km,Renovation x Post x Near,4,0.0900***,(0.0186)
+(c) Triple difference: 0-500 m versus 1-2 km,Renovation x Post x Near,5,-0.0056***,(0.0017)
+(c) Triple difference: 0-500 m versus 1-2 km,Number of observations,1,"625,487",
+(c) Triple difference: 0-500 m versus 1-2 km,Number of observations,2,"625,487",
+(c) Triple difference: 0-500 m versus 1-2 km,Number of observations,3,"625,487",
+(c) Triple difference: 0-500 m versus 1-2 km,Number of observations,4,"625,487",
+(c) Triple difference: 0-500 m versus 1-2 km,Number of observations,5,"625,487",
+(c) Triple difference: 0-500 m versus 1-2 km,Adjusted R2,1,0.005,
+(c) Triple difference: 0-500 m versus 1-2 km,Adjusted R2,2,0.005,
+(c) Triple difference: 0-500 m versus 1-2 km,Adjusted R2,3,0.001,
+(c) Triple difference: 0-500 m versus 1-2 km,Adjusted R2,4,0.856,
+(c) Triple difference: 0-500 m versus 1-2 km,Adjusted R2,5,0.030,

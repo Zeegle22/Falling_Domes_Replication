@@ -1,0 +1,64 @@
+panel,row,col,cellb,cells
+,After renovation,1,-0.012,(0.185)
+,After renovation,2,0.038,(0.164)
+,After renovation,3,0.117,(0.273)
+,After renovation,4,0.074,(0.122)
+,After renovation,5,0.007,(0.079)
+,After renovation,6,-0.276,(0.213)
+,After renovation,7,-0.019,(0.082)
+,Three or more years before,1,0.454,(0.298)
+,Three or more years before,2,0.126,(0.129)
+,Three or more years before,3,-0.277,(0.329)
+,Three or more years before,4,-0.074,(0.119)
+,Three or more years before,5,-0.030,(0.080)
+,Three or more years before,6,0.194,(0.186)
+,Three or more years before,7,-0.121,(0.105)
+,Two years before,1,0.472**,(0.208)
+,Two years before,2,0.049,(0.084)
+,Two years before,3,0.015,(0.280)
+,Two years before,4,-0.006,(0.078)
+,Two years before,5,-0.118*,(0.060)
+,Two years before,6,0.001,(0.151)
+,Two years before,7,-0.036,(0.087)
+,Year of renovation,1,0.172,(0.195)
+,Year of renovation,2,0.093,(0.160)
+,Year of renovation,3,0.036,(0.263)
+,Year of renovation,4,0.073,(0.121)
+,Year of renovation,5,-0.079,(0.074)
+,Year of renovation,6,-0.042,(0.196)
+,Year of renovation,7,-0.043,(0.082)
+,One year after,1,0.169,(0.290)
+,One year after,2,0.095,(0.191)
+,One year after,3,0.007,(0.343)
+,One year after,4,0.029,(0.123)
+,One year after,5,-0.005,(0.109)
+,One year after,6,-0.825***,(0.303)
+,One year after,7,-0.089,(0.099)
+,Two or more years after,1,0.056,(0.383)
+,Two or more years after,2,-0.162,(0.207)
+,Two or more years after,3,0.100,(0.424)
+,Two or more years after,4,0.004,(0.175)
+,Two or more years after,5,0.034,(0.129)
+,Two or more years after,6,-0.026,(0.429)
+,Two or more years after,7,-0.099,(0.118)
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",1,0.30,
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",2,7.71,
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",3,0.23,
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",4,13.38,
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",5,0.82,
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",6,0.42,
+,"Mean before renovation (per 1,000 posts; per 10,000 characters)",7,1.18,
+,City-years,1,"1,168",
+,City-years,2,"1,218",
+,City-years,3,661,
+,City-years,4,"1,222",
+,City-years,5,"1,402",
+,City-years,6,"1,234",
+,City-years,7,"1,418",
+,Cities,1,178,
+,Cities,2,188,
+,Cities,3,95,
+,Cities,4,189,
+,Cities,5,176,
+,Cities,6,155,
+,Cities,7,178,

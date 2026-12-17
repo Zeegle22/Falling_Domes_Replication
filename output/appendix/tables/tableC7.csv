@@ -1,0 +1,37 @@
+panel,row,col,cellb,cells
+(a) Control variables as outcomes,Population intensity,1,-0.007,(0.006)
+(a) Control variables as outcomes,Population intensity,2,39.695,
+(a) Control variables as outcomes,Population intensity,3,-0.021***,(0.006)
+(a) Control variables as outcomes,Population intensity,4,36.621,
+(a) Control variables as outcomes,Night-light intensity,1,-0.194,(0.154)
+(a) Control variables as outcomes,Night-light intensity,2,11.531,
+(a) Control variables as outcomes,Night-light intensity,3,-0.271*,(0.157)
+(a) Control variables as outcomes,Night-light intensity,4,11.166,
+(a) Control variables as outcomes,Subway station within 500 m,1,0.0085,(0.0092)
+(a) Control variables as outcomes,Subway station within 500 m,2,0.188,
+(a) Control variables as outcomes,Subway station within 500 m,3,-0.0018,(0.0019)
+(a) Control variables as outcomes,Subway station within 500 m,4,0.031,
+(a) Control variables as outcomes,Total restaurants,1,-0.671,(8.398)
+(a) Control variables as outcomes,Total restaurants,2,277.707,
+(a) Control variables as outcomes,Total restaurants,3,-0.123***,(0.031)
+(a) Control variables as outcomes,Total restaurants,4,1.304,
+"(b) Single POI vintage, 2018-2022",Halal count,1,-4.7282***,(0.9855)
+"(b) Single POI vintage, 2018-2022",Halal count,2,24.385,
+"(b) Single POI vintage, 2018-2022",Halal count,3,-0.0412***,(0.0043)
+"(b) Single POI vintage, 2018-2022",Halal count,4,0.114,
+"(b) Single POI vintage, 2018-2022","Halal share, all cells",1,-0.0273***,(0.0099)
+"(b) Single POI vintage, 2018-2022","Halal share, all cells",2,0.134,
+"(b) Single POI vintage, 2018-2022","Halal share, all cells",3,-0.0049***,(0.0005)
+"(b) Single POI vintage, 2018-2022","Halal share, all cells",4,0.017,
+"(b) Single POI vintage, 2018-2022","Halal share, cells with restaurants",1,-0.0335***,(0.0084)
+"(b) Single POI vintage, 2018-2022","Halal share, cells with restaurants",2,0.204,
+"(b) Single POI vintage, 2018-2022","Halal share, cells with restaurants",3,-0.0197***,(0.0027)
+"(b) Single POI vintage, 2018-2022","Halal share, cells with restaurants",4,0.102,
+"(c) Single vintage, weighted by pre-policy restaurant densit",Halal count,1,-14.3534***,(4.6876)
+"(c) Single vintage, weighted by pre-policy restaurant densit",Halal count,3,-0.2408***,(0.0364)
+"(c) Single vintage, weighted by pre-policy restaurant densit",  pre-renovation average (Halal count),1,0.1931,(3.2082)
+"(c) Single vintage, weighted by pre-policy restaurant densit",  pre-renovation average (Halal count),3,0.0305,(0.0226)
+"(c) Single vintage, weighted by pre-policy restaurant densit","Halal share, all cells",1,-0.0440***,(0.0084)
+"(c) Single vintage, weighted by pre-policy restaurant densit","Halal share, all cells",3,-0.0189***,(0.0025)
+"(c) Single vintage, weighted by pre-policy restaurant densit","  pre-renovation average (Halal share, all cells)",1,0.0077,(0.0081)
+"(c) Single vintage, weighted by pre-policy restaurant densit","  pre-renovation average (Halal share, all cells)",3,0.0012,(0.0029)
