@@ -131,3 +131,7 @@ The package does not generate the following exhibits: Figures 1, 2 and 4; the di
 Stata 18 (MP). User-written commands: `csdid` 1.81, `drdid` 1.7, `did_imputation` (22 November 2023), `reghdfe` 6.12.3, `ftools` 2.49.1, `ppmlhdfe` 2.3.3, `honestdid` 1.3.4, and `moremata`.
 
 A full run takes about 13 hours on a two-core machine with 8 GB of memory: about 7 hours for the main text and 6 hours for the appendix. Most of the time goes to the cell-level Callaway–Sant'Anna estimates.
+
+## License
+
+The code (`master.do` and `code/`) is released under the MIT License, in `LICENSE-CODE`. The data in `data/` and the results in `output/` are released under the Creative Commons Attribution 4.0 International License, in `LICENSE-DATA`. Please cite the article when you use them. The licenses cover the files compiled for this package. They do not cover the raw sources these files were built from.
